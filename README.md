@@ -27,7 +27,7 @@ Actualmente estoy buscando una **oportunidad de patrocinio empresarial** que me 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,ts,nodejs,react,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,ts,nodejs,react,git,github,vscode,php,java,c#" />
 
 </div>
 
