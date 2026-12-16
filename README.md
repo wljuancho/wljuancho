@@ -45,18 +45,6 @@ Tecnologías y herramientas con las que he trabajado:
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wljuancho&layout=compact&hide_border=true&theme=transparent" alt="Lenguajes más usados en GitHub" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wljuancho&theme=github-compact&hide_border=true&area=true" alt="Gráfico de actividad reciente en GitHub" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wljuancho/wljuancho/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wljuancho/wljuancho/output/github-contribution-grid-snake.svg" />
-    <img alt="Animación de serpiente sobre el calendario de contribuciones de GitHub" src="https://raw.githubusercontent.com/wljuancho/wljuancho/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
 ## Contacto
 
 - **Portafolio:** [juan-angel-portfolio.vercel.app](https://juan-angel-portfolio.vercel.app/)
